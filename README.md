@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @small-cold-hands
-- 👀 I’m interested in Python programming, new communication, new interesting experience, glad to see everyone ^^
-- 🌱 I’m currently learning Ml engenering
-- 📫 How to reach me Blizzard74su@gmail.com
-- ⚡ Fun fact: 
-I have a variety of options, I adore animals, I am fond of reptiles ^^
+A personal repo where I track my progress studying neural networks,
+machine learning, and related AI topics. Not a course, not a guide —
+just my notes, code, and experiments.
+
+- Pet projects to practice what I've learned -
 
 <!---
 small-cold-hands/small-cold-hands is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
